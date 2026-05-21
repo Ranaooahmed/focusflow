@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FocusFlow</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header>
+    <h1>FocusFlow </h1>
+    <p id="date"></p>
+
+    <button id="darkModeBtn">Dark Mode </button>
+  </header>
+
+  <section class="add-task">
+
+    <input type="text" id="taskInput" placeholder="Enter task name">
+    <input type="number" id="timeInput" placeholder="Minutes">
+
+    <button id="addBtn">Add Task</button>
+
+  </section>
+
+  <section class="tasks-container" id="tasksContainer">
+
+    <p id="emptyText">No tasks yet!</p>
+
+  </section>
+
+  <section class="progress-section">
+
+    <h2>Daily Progress</h2>
+
+    <div class="progress-bar">
+      <div class="progress" id="progress"></div>
+    </div>
+
+    <p id="progressText">0% Completed</p>
+
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
